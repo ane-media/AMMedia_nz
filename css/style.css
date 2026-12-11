@@ -1054,3 +1054,4 @@ html { scroll-behavior: smooth; }
 @media (max-width: 760px) {
   .gallery-grid.two { grid-template-columns: 1fr; }
 }
+.gallery-grid.whai-portraits { margin-top: 16px; }
