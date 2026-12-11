@@ -1057,11 +1057,13 @@ html { scroll-behavior: smooth; }
 .gallery-grid.whai-portraits { margin-top: 16px; }
 
 /* 30. RED BULL BANNER (cheeky ask) ====================================== */
-.rb-banner { background: var(--accent-lt); color: #0c0c0c; padding: clamp(48px, 7vw, 88px) 0; }
-.rb-inner { display: flex; align-items: center; justify-content: space-between; gap: 40px; flex-wrap: wrap; }
-.rb-kicker { color: #0c0c0c; opacity: .7; }
-.rb-title { font-size: clamp(40px, 6vw, 76px); line-height: 1; font-weight: 400; margin: 12px 0 16px; color: #0c0c0c; }
-.rb-title em { color: #fafafa; }
-.rb-text { font-size: 19px; max-width: 520px; margin: 0; color: #0c0c0c; }
-.rb-banner .rb-btn { background: #0c0c0c; border-color: #0c0c0c; color: #fafafa; flex: none; }
-.rb-banner .rb-btn:hover { background: #fafafa; border-color: #fafafa; color: #0c0c0c; }
+/* Uses the page's own colours, so it sits on light pages and dark pages alike. */
+.rb-banner { background: transparent; color: var(--ink); padding: clamp(48px, 7vw, 88px) 0; }
+.rb-inner { display: flex; align-items: center; justify-content: space-between; gap: 40px; flex-wrap: wrap;
+  border-top: 1px solid var(--accent); border-bottom: 1px solid var(--accent); padding-block: clamp(32px, 5vw, 56px); }
+.rb-kicker { color: var(--accent); }
+.rb-title { font-size: clamp(40px, 6vw, 76px); line-height: 1; font-weight: 400; margin: 12px 0 16px; color: var(--ink); }
+.rb-title em { color: var(--accent); }
+.rb-text { font-size: 19px; max-width: 520px; margin: 0; color: var(--ink); }
+.rb-banner .rb-btn { background: var(--accent); border-color: var(--accent); color: #fafafa; flex: none; }
+.rb-banner .rb-btn:hover { background: var(--ink); border-color: var(--ink); color: var(--ground); }
