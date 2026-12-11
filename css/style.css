@@ -1056,19 +1056,12 @@ html { scroll-behavior: smooth; }
 }
 .gallery-grid.whai-portraits { margin-top: 16px; }
 
-/* 30. CHEEKY RED BULL P.S. LINES ======================================== */
-.about-text p.redbull-ps, .redbull-ps {
-  margin-top: 12px; padding: 18px 22px;
-  background: rgba(181, 74, 28, .07); border: 1px solid rgba(181, 74, 28, .35);
-  font-size: 23px; line-height: 1.4; color: var(--ink);
-}
-.redbull-ps strong { font-style: normal; font-family: var(--sans); font-weight: 500; font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--accent); display: block; margin-bottom: 6px; }
-.redbull-ps a { color: var(--accent); font-weight: 400; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 2px; }
-.redbull-ps a:hover { color: var(--ink); }
-.sendit-ps {
-  margin-top: 32px; padding: 16px 20px; max-width: 560px;
-  border: 1px solid var(--accent-lt); background: rgba(12, 12, 12, .45);
-  font-size: 23px; line-height: 1.4; color: #fafafa;
-}
-.sendit-ps a { color: var(--accent-lt); text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 2px; }
-.sendit-ps a:hover { color: #fafafa; }
+/* 30. RED BULL BANNER (cheeky ask) ====================================== */
+.rb-banner { background: var(--accent-lt); color: #0c0c0c; padding: clamp(48px, 7vw, 88px) 0; }
+.rb-inner { display: flex; align-items: center; justify-content: space-between; gap: 40px; flex-wrap: wrap; }
+.rb-kicker { color: #0c0c0c; opacity: .7; }
+.rb-title { font-size: clamp(40px, 6vw, 76px); line-height: 1; font-weight: 400; margin: 12px 0 16px; color: #0c0c0c; }
+.rb-title em { color: #fafafa; }
+.rb-text { font-size: 19px; max-width: 520px; margin: 0; color: #0c0c0c; }
+.rb-banner .rb-btn { background: #0c0c0c; border-color: #0c0c0c; color: #fafafa; flex: none; }
+.rb-banner .rb-btn:hover { background: #fafafa; border-color: #fafafa; color: #0c0c0c; }
