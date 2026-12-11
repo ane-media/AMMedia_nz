@@ -1029,8 +1029,8 @@ html { scroll-behavior: smooth; }
 .sendit-btns { justify-content: flex-start; margin-top: 36px; }
 .sendit .sendit-btn { border-color: #fafafa; color: #fafafa; }
 .sendit .sendit-btn:hover { background: #fafafa; color: var(--ink); }
-.sendit .sendit-btn-fill { background: var(--accent-lt); border-color: var(--accent-lt); color: var(--ink); }
-.sendit .sendit-btn-fill:hover { background: #fafafa; border-color: #fafafa; color: var(--ink); }
+.sendit .sendit-btn-fill { background: var(--accent-lt); border-color: var(--accent-lt); color: #0c0c0c; }
+.sendit .sendit-btn-fill:hover { background: #fafafa; border-color: #fafafa; color: #0c0c0c; }
 @media (max-width: 760px) {
   .sendit::after { background: rgba(12,12,12,.72); }
   .sendit-text { font-size: 16px; }
