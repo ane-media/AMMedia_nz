@@ -979,6 +979,13 @@ html { scroll-behavior: smooth; }
 .form-thanks h3 { font-size: 40px; font-weight: 300; color: var(--ink); margin: 0; line-height: 1.1; }
 .form-thanks p { max-width: 460px; margin: 0; }
 .form-thanks a { color: var(--accent); }
+/* Request a date: ticks */
+.form > .field { flex: none; }
+.checks { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 12px 32px; }
+.checks legend { color: var(--muted); padding: 0; margin-bottom: 12px; width: 100%; }
+.check { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; font-size: 16px; color: var(--text); cursor: pointer; }
+.check input { width: 18px; height: 18px; margin: 0; accent-color: var(--ink); }
+.form-submit .small a { color: var(--ink); }
 .form-error { color: var(--accent); font-size: 14px; margin: 0; }
 
 /* 26. SEEN PORTRAIT SERIES + INVITE TILES ================================

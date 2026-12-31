@@ -69,7 +69,7 @@
           <a class="nav-link" href="#prices">Investment</a>
         </nav>
       </details>
-      <a class="btn btn-small label" href="#book">Enquire</a>
+      <a class="btn btn-small label" href="#book">Request a date</a>
     </nav>
 
   </div>
@@ -401,23 +401,23 @@
 
 
 <!-- =====================================================================
-     SECTION 8 — ENQUIRE (BOOKING)
+     SECTION 8 — REQUEST A DATE (BOOKING)
      The form opens the visitor's email app. To receive submissions
      straight to your inbox instead, see README.md → "Make the form send".
      ===================================================================== -->
 <section id="book" class="section container-sm">
 
   <div class="stack-center">
-    <span class="label muted">Enquire</span>
-    <h2 class="serif heading">Let's <em>chat.</em></h2>
+    <span class="label muted">Request a date</span>
+    <h2 class="serif heading">Pick your <em>date.</em></h2>
   </div>
 
   <!-- Three steps -->
   <div class="steps">
     <div class="step">
       <span class="numeral">I.</span>
-      <h3>Tell me the moment</h3>
-      <p>The date, the place, the people and the vibe. The more you share, the better.</p>
+      <h3>Request your date</h3>
+      <p>The day, the place and what you need. I'll check it's free and come back to you.</p>
     </div>
     <div class="step">
       <span class="numeral">II.</span>
@@ -431,18 +431,20 @@
     </div>
   </div>
 
-  <!-- Enquiry form — sends to your inbox through Formspree (formspree.io, form xaeezndr).
+  <!-- Request a date — sends to your inbox through Formspree (formspree.io, form xaeezndr).
+       The subject line "Date request" is how the AM Media app finds these emails: keep it.
        js/form.js keeps visitors on the page and shows a thank-you. -->
   <form class="form" id="enquiry" action="https://formspree.io/f/xaeezndr" method="POST">
-    <input type="hidden" name="_subject" value="New booking enquiry — AM Media NZ">
+    <input type="hidden" name="_subject" value="Date request — AM Media NZ">
     <input type="text" name="_gotcha" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
     <div class="form-row">
       <label class="field label">Name<input type="text" name="name" autocomplete="name" required></label>
       <label class="field label">Email<input type="email" name="email" autocomplete="email" required></label>
     </div>
     <div class="form-row">
-      <label class="field label">Discipline
-        <select name="discipline">
+      <label class="field label">Phone<input type="tel" name="phone" autocomplete="tel"></label>
+      <label class="field label">Type of shoot
+        <select name="type">
           <option>Sport &amp; fitness</option>
           <option>Events</option>
           <option>Live music</option>
@@ -452,12 +454,23 @@
           <option>Something else</option>
         </select>
       </label>
-      <label class="field label">Date<input type="date" name="date"></label>
     </div>
-    <label class="field label">Location<input type="text" name="location"></label>
+    <div class="form-row">
+      <label class="field label">Date<input type="date" name="date" required></label>
+      <label class="field label">Time<input type="text" name="time" placeholder="e.g. 6pm to 9pm"></label>
+    </div>
+    <label class="check"><input type="checkbox" name="flexible" value="yes"> My date is flexible</label>
+    <label class="field label">Location<input type="text" name="location" autocomplete="off"></label>
+    <fieldset class="checks">
+      <legend class="label">What you need</legend>
+      <label class="check"><input type="checkbox" name="needs" value="photos" checked> Photos</label>
+      <label class="check"><input type="checkbox" name="needs" value="reels"> Reels</label>
+      <label class="check"><input type="checkbox" name="needs" value="video"> Video</label>
+    </fieldset>
     <label class="field label">Tell me the good stuff<textarea name="message" rows="4"></textarea></label>
     <div class="form-submit">
-      <button class="btn btn-fill label" type="submit">Send it my way</button>
+      <button class="btn btn-fill label" type="submit">Request this date</button>
+      <p class="small">Just have a question? <a href="mailto:ane@ammedianz.com?subject=Question%20for%20AM%20Media">Email me instead</a>.</p>
       <p class="fine">Under-18s in the shoot? I confirm parent or guardian media consent first, every time.</p>
     </div>
   </form>
@@ -508,7 +521,7 @@
       <a href="music.html">Music</a>
       <a href="portraits-weddings.html">Portraits &amp; weddings</a>
       <a href="#prices">Investment</a>
-      <a href="#book">Enquire</a>
+      <a href="#book">Request a date</a>
     </nav>
     <p class="serif">Based in Papamoa · keen to travel anywhere in Aotearoa</p>
     <p class="copyright">© 2026 AM Media NZ</p>
